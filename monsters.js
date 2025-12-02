@@ -1,10 +1,8 @@
 const embyImage = new Image();
 
-embyImage.src =
-  "/Users/jamesverano/Documents/Pokemon by me/Images/embySprite.png";
+embyImage.src = "Images/embySprite.png";
 const draggleImage = new Image();
-draggleImage.src =
-  "/Users/jamesverano/Documents/Pokemon by me/Images/draggleSprite.png";
+draggleImage.src = "Images/draggleSprite.png";
 const monsters = {
   Emby: {
     position: {
@@ -12,7 +10,7 @@ const monsters = {
       y: 325,
     },
     image: {
-      src: "/Users/jamesverano/Documents/Pokemon by me/Images/embySprite.png",
+      src: "Images/embySprite.png",
     },
     frames: {
       max: 4,
@@ -28,7 +26,7 @@ const monsters = {
       y: 100,
     },
     image: {
-      src: "/Users/jamesverano/Documents/Pokemon by me/Images/draggleSprite.png",
+      src: "Images/draggleSprite.png",
     },
     frames: {
       max: 4,
